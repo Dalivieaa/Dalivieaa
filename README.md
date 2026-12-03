@@ -1,4 +1,4 @@
-# greetings, travelers!🌷
+# greetings, travelers! ૮₍ ˶ᵔ ᵕ ᵔ˶ ₎ა🌷
 <img src="https://github.com/user-attachments/assets/70f95709-039a-4f6f-a82f-0e9d2ebd79d2" width="100%">
 
 * 💫 still figuring things out...
