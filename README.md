@@ -3,6 +3,7 @@
 
 * 💫 still figuring things out...
 * 🎧 vibing to arctic monkeys - secret door
+* 🕯️ time to summon ricky montgomery for a ritual this december
 ---
 
 #### 💻 language and skills 
