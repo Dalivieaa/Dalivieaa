@@ -2,7 +2,7 @@
 <img src="https://github.com/user-attachments/assets/70f95709-039a-4f6f-a82f-0e9d2ebd79d2" width="100%">
 
 * 💫 still figuring things out...
-* 🎧 vibing to arctic monkeys - secret door
+* 🎧 vibing to arctic monkeys - secret door, snap out of it, wyocmwyh
 * 🕯️ time to summon ricky montgomery for a ritual this december
 ---
 
